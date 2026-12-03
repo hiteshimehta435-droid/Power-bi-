@@ -37,6 +37,11 @@ The project uses four CSV datasets:
 - Data Modeling
 - CSV Datasets
 - Data Visualization
+## Dashboard 
+
+<img width="990" height="553" alt="Power bi " src="https://github.com/user-attachments/assets/93db663d-4867-41d9-a076-91b6795a647e" />
+
+
 
 ## 🔄 Project Workflow
 
